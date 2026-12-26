@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.zaakboys.app",
+        "sha256_cert_fingerprints": ["15:6B:7D:E9:C8:2D:99:EB:07:0E:8F:7F:BC:82:86:62:5C:C1:8A:D8:C9:67:A6:8A:C9:85:D5:56:99:B5:C8:C3"]
+      }
+    }]
